@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Happy Birthday 🌸</title>
+<title>Happy Birthday </title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -160,10 +160,10 @@ section{min-height:100dvh;display:flex;flex-direction:column;align-items:center;
 
 <!-- =============== EDIT THESE 3 THINGS =============== -->
 <script>
-const NAME  = "Sakura";          // her name
+const NAME  = "Bhalu";          // her name
 const PHOTO = "photo.jpg";       // put your picture in the same folder with this file name
 const MSG   = [                  // your messages (add / remove as you like)
-  {t:"Dear "+"Sakura"+",", m:"Today is all about you! You bring so much light and warmth into everyone's life, just like cherry blossoms in spring.", e:"🌸🐰"},
+  {t:"Dear "+ NAME +",", m:"Today is all about you! You bring so much light and warmth into everyone's life, just like cherry blossoms in spring.", e:"🌸🐰"},
   {t:"My wish for you", m:"May your year be filled with laughter, cute little surprises, big dreams coming true and every wish blooming beautifully.", e:"🐱💖"},
   {t:"Keep shining", m:"Stay as sweet, strong and lovely as you are. You deserve all the happiness in the world!", e:"🐻✨"}
 ];
@@ -192,7 +192,7 @@ const MSG   = [                  // your messages (add / remove as you like)
   <div class="hb script">Happy Birthday</div>
   <div class="name script" id="nm"></div>
   <div class="animals"><span>🐰</span><span>🐱</span><span>🐼</span><span>🐻</span></div>
-  <div class="scroll">scroll down 💗<br>⌄</div>
+  <div class="scroll">scroll down <br>⌄</div>
 </section>
 
 <div id="msgs"></div>
@@ -222,8 +222,8 @@ const MSG   = [                  // your messages (add / remove as you like)
       </div>
     </div>
   </div>
-  <div class="hint">Tap the gift box 💝</div>
-  <div class="photo" id="photo"><img id="pic" alt="Birthday memory"><p class="script">Happy Birthday 💖</p></div>
+  <div class="hint">Tap the gift box </div>
+  <div class="photo" id="photo"><img id="pic" alt="Birthday memory"><p class="script">Happy Birthday </p></div>
   <b class="peek pl">🦊</b><b class="peek pr">🐰</b>
 </section>
 
@@ -241,7 +241,7 @@ MSG.forEach((x,i)=>{
 });
 
 /* falling petals, hearts */
-const bits=['🌸','💗','🌸','💕','🌷','💖'];
+const bits=['🌸','🌸','🌷'];
 for(let i=0;i<22;i++){
   const e=document.createElement('span');
   e.textContent=bits[i%bits.length];
@@ -294,7 +294,7 @@ document.querySelectorAll('section').forEach(s=>io.observe(s));
 (function(){
   const d=$('#deco'), rnd=(a,b)=>a+Math.random()*(b-a);
   const add=(txt,cls,css)=>{const e=document.createElement('span');e.textContent=txt;e.className=cls;e.style.cssText=css;d.appendChild(e)};
-  ['🎈','🎈','🎈','🎀','🎈','🎈','💗','🎈'].forEach(t=>add(t,'bl',`left:${rnd(2,92)}vw;font-size:${rnd(30,48)}px;animation-duration:${rnd(15,26)}s;animation-delay:${-rnd(0,24)}s`));
+  ['🎈','🎈','🎈','🎀','🎈','🎈','🎈'].forEach(t=>add(t,'bl',`left:${rnd(2,92)}vw;font-size:${rnd(30,48)}px;animation-duration:${rnd(15,26)}s;animation-delay:${-rnd(0,24)}s`));
   for(let i=0;i<20;i++) add(['✨','⭐','💫','✨'][i%4],'st',`left:${rnd(0,96)}vw;top:${rnd(0,96)}vh;font-size:${rnd(12,24)}px;animation-duration:${rnd(2.5,5)}s;animation-delay:${-rnd(0,5)}s`);
   for(let i=0;i<4;i++) add('🦋','bf',`top:${rnd(8,80)}vh;left:0;font-size:${rnd(24,34)}px;animation-duration:${rnd(16,26)}s;animation-delay:${-rnd(0,20)}s`);
   for(let i=0;i<4;i++) add('☁️','cl',`top:${rnd(2,85)}vh;left:0;font-size:${rnd(50,90)}px;animation-duration:${rnd(40,70)}s;animation-delay:${-rnd(0,60)}s`);
@@ -302,7 +302,7 @@ document.querySelectorAll('section').forEach(s=>io.observe(s));
 
 /* confetti burst */
 function confetti(x,y,n=30){
-  const set=['🎉','💖','🌸','✨','⭐','🎊','💕','🌷'];
+  const set=['🎉','🌸','✨','⭐','🎊','🌷'];
   for(let i=0;i<n;i++){
     const e=document.createElement('span'),a=Math.random()*Math.PI*2,r=rnd2(90,260);
     e.className='cf';e.textContent=set[i%set.length];
